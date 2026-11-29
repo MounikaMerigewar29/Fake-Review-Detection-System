@@ -282,9 +282,11 @@ This project is open source and available under the MIT License.
 
 **Monika Merigewar**
 - GitHub: [@MounikaMerigewar29](https://github.com/MounikaMerigewar29)
+  
 **Snehitha Surigi**
-- GitHub: @snehithasurigi (https://github.com/snehithasurigi)
-- Project: Fake Review Detection System
+- GitHub: [@snehithasurigi](https://github.com/snehithasurigi)
+
+  Project: Fake Review Detection System
 
 ---
 
